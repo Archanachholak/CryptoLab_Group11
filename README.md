@@ -275,35 +275,37 @@ The following technologies and tools are used across the laboratory assignments,
 
 ## 📂 Repository Structure
 
-```text
+## 📂 Repository Structure
+
+
 CryptoLabX/
 │
-├── classical/
-│   ├── shift_cipher/
-│   ├── playfair_cipher/
-│   ├── vigenere_cipher/
-│   └── monoalphabetic_cipher/
+├── MT19937_Predictable_Token_Attack/
+│   └── Predictable password reset token attack
 │
-├── modern/
-│   ├── aes/
-│   └── aes_cbc/
+├── MT19937_Stream_Cipher/
+│   └── MT19937 stream cipher and seed recovery
 │
-├── hashing/
-│
-├── attacks/
-│   ├── shift_cipher_attack/
-│   ├── monoalphabetic_attack/
-│   ├── vigenere_kasiski_attack/
-│   ├── padding_oracle_attack/
-│   └── mt19937_attack/
+├── OS_Random_Number_Analysis/
+│   └── Operating system random number generation analysis
 │
 ├── analysis/
-│   ├── frequency_analysis/
-│   ├── chi_square/
-│   ├── random_number_analysis/
-│   └── miller_rabin/
+│   └── Statistical and cryptographic analysis
 │
-├── docs/
+├── attacks/
+│   └── Cryptanalysis and practical attack implementations
+│
+├── classical/
+│   └── Classical cipher implementations
+│
+├── math/
+│   └── Mathematical algorithms and number theory
+│
+├── modern/
+│   └── Modern cryptographic algorithms
+│
+├── outputs/
+│   └── Generated outputs and experimental results
 │
 ├── secure_application/
 │   ├── src/
@@ -316,8 +318,23 @@ CryptoLabX/
 │   ├── testcases/
 │   └── README.md
 │
-└── README.md
-```
+├── tests/
+│   └── Test cases and verification
+│
+├── utils/
+│   └── Helper functions and utilities
+│
+├── vigenere/
+│   └── Vigenère cipher and cryptanalysis
+│
+├── .gitignore
+├── README.md
+├── log.txt
+├── main.py
+└── padding_oracle_submission.zip
+
+
+*Note: Individual directories contain their respective source files, documentation, test cases, and experimental outputs.*
 
 *Note: The structure represents the recommended organization. Individual folders contain the corresponding implementation files, reports, test cases, and outputs.*
 
